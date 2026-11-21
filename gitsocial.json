@@ -1,12 +1,12 @@
 {
-    "version": "0.30.0",
+    "version": "0.31.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gitsocial-org/gitsocial/releases/download/v0.30.0/gitsocial_0.30.0_windows_amd64.zip",
+            "url": "https://github.com/gitsocial-org/gitsocial/releases/download/v0.31.0/gitsocial_0.31.0_windows_amd64.zip",
             "bin": [
                 "gitsocial.exe"
             ],
-            "hash": "95ab43918622ea249a91b285f10e36b840feb283e018956708e7d7a617fc9845"
+            "hash": "1699a290644f5aa0956b931834b351d1abda5faff305ff15e254771d727e2d04"
         }
     },
     "homepage": "https://gitsocial.org",
